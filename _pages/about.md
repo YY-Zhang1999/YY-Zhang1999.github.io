@@ -6,7 +6,7 @@ subtitle: Ph.D. student, <a href='https://twin-cities.umn.edu/'>University of Mi
 
 profile:
   align: right
-  image: prof_pic.jpg # TODO: replace assets/img/prof_pic.jpg with your photo
+  image: prof_pic.jpg
   image_circular: false
   more_info: >
     <p>University of Minnesota</p>
