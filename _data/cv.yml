@@ -1,0 +1,85 @@
+cv:
+  name: Yiyuan Zhang
+  label: Ph.D. Student
+  email: zhan9481@umn.edu
+  location: Minneapolis, MN
+  summary: "AI for Science: generative models (diffusion, flow matching) for protein structure and dynamics; physics-guided machine learning; protein mechanics and single-molecule biophysics; reliability of LLMs for scientific reasoning."
+
+  social_networks:
+    - network: GitHub
+      username: YY-Zhang1999
+
+  sections:
+    Education:
+      - institution: University of Minnesota Twin Cities
+        location: Minneapolis, MN, USA
+        area: Mechanical Engineering
+        studyType: Ph.D. Student
+        start_date: 2024-09
+        end_date: present
+        highlights:
+          - "Advisor: Prof. Murti Salapaka. GPA: 3.81/4.00."
+          - "Research: generative and physics-guided machine learning for protein mechanics and single-molecule force spectroscopy, with applications to therapeutic discovery for Duchenne muscular dystrophy."
+
+      - institution: Zhejiang University
+        location: Hangzhou, China
+        area: Mechanical Engineering
+        studyType: M.S.
+        start_date: 2021-09
+        end_date: 2024-07
+        highlights:
+          - "Thesis: Research on Layout Optimization and Energy Management of Air-Lifted Artificial Upwelling Systems."
+
+      - institution: Dalian Maritime University
+        location: Dalian, China
+        area: Marine Engineering
+        studyType: B.Eng.
+        start_date: 2017-09
+        end_date: 2021-07
+
+    Experience:
+      - company: University of Minnesota Twin Cities
+        position: Graduate Research Assistant, Electrical Engineering
+        location: Minneapolis, MN
+        start_date: 2024-09
+        end_date: present
+        highlights:
+          - "GenUnfold (first author, ICML 2026): a physics-guided diffusion model that generates protein mechanical unfolding trajectories directly from sequence and structure."
+          - "MechPath (under review): a geometry-preserving flow-matching model for protein mechanical unfolding."
+          - "Scientific sycophancy in LLMs (first author, Findings of EMNLP 2026): how LLMs fail when given flawed scientific premises, what triggers the failures, and how to mitigate them."
+
+      - company: Zhejiang University
+        position: Graduate Research Assistant, Mechanical Engineering
+        location: Hangzhou, China
+        start_date: 2021-09
+        end_date: 2024-07
+        highlights:
+          - "Deep reinforcement learning for energy management of an artificial upwelling system (first author, Ocean Engineering 2024)."
+          - "Discrete particle swarm optimization for the layout of underwater nozzle arrays (first author, Applied Ocean Research 2023)."
+          - "Co-authored six further journal papers on numerical modeling, sensing, and macroalgae-based carbon removal."
+
+    Awards:
+      - title: Mechanical Engineering Department Distinguished Scholar
+        date: 2024
+        awarder: University of Minnesota
+      - title: Outstanding Graduate
+        date: 2024
+        awarder: Zhejiang University
+      - title: Academic and Practical Creativity Graduate Award
+        date: 2023
+        awarder: Zhejiang University
+      - title: Outstanding Graduate
+        date: 2021
+        awarder: Dalian Maritime University
+
+    Skills:
+      - name: Programming
+        icon: fa-solid fa-code
+        keywords: "Python, MATLAB, Git, Linux"
+      - name: Machine Learning
+        icon: fa-solid fa-brain
+        keywords: "PyTorch, diffusion models and flow matching, physics-guided generative modeling, reinforcement learning, LLM evaluation"
+      - name: Scientific Computing
+        icon: fa-solid fa-flask
+        keywords: "Protein structure and trajectory data analysis, numerical simulation, optimization, signal processing"
+

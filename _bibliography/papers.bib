@@ -1,0 +1,146 @@
+---
+---
+
+% Fields used by the site: abbr (venue badge, colors in _data/venues.yml),
+% selected (show on home page), html / pdf / code / arxiv (buttons), abstract, bibtex_show.
+
+@inproceedings{zhang2026genunfold,
+  abbr        = {ICML},
+  title       = {{GenUnfold}: Rapidly Predict Protein Mechanical Unfolding Trajectory via a Physics-Guided Diffusion Model},
+  author      = {Zhang, Yiyuan and Hua, Cailong and Singh, Vinitendra and Muretta, Joseph M. and Ervasti, James M. and Salapaka, Murti V.},
+  booktitle   = {Proceedings of the 43rd International Conference on Machine Learning (ICML)},
+  series      = {Proceedings of Machine Learning Research},
+  volume      = {306},
+  year        = {2026},
+  publisher   = {PMLR},
+  html        = {https://proceedings.mlr.press/v306/zhang26bn.html},
+  pdf         = {https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26bn/zhang26bn.pdf},
+  abstract    = {Many fundamental biological processes are governed by mechanical forces, with proteins acting as the key molecular mediators. Elucidating how protein unfolding responds to force is critical for understanding the mechano-pathologies, such as cardiomyopathy and muscular dystrophy. While the unfolding trajectories measured by Single-Molecule Force Spectroscopy (SMFS) map the instantaneous force response against molecular extension, its broader application is limited by time-consuming data collection and high operational costs. Here, we present the first scalable generative diffusion framework for full unfolding trajectory prediction, which integrates protein encoders for multi-scale conditioning. Beyond establishing the field's first systematic benchmark using existing models, we propose GenUnfold, a novel physics-guided diffusion model that combines global coevolutionary context with a local mechanical representation of the protein. The representation is derived from a novel physics-biased attention mechanism, which steers the generative diffusion process by modeling dynamic residue dependencies as a function of both structural topology and interaction stiffness. The benchmark for this task is built upon the biomolecule stretching database and several representative baseline models. Empirical results demonstrate that GenUnfold achieves state-of-the-art performance, reducing distributional error (FID) by 30\% and 54\% compared to pretrained Evolutionary Scale Model (ESM)-2 and standard transformer, respectively. Beyond statistical curve similarity, GenUnfold demonstrates superior physical consistency; in downstream mechanical property prediction, it reduces prediction errors for unfolding force and energy distributions by 6\% and 36\% over the ESM-2 baseline. These results indicate that while existing generative AI approaches can alleviate the need for predicting representative force curves, GenUnfold further improves performance by leveraging the synergy between protein structure and evolutionary information. By enabling proteome-wide screening to identify mechanical candidates before costly physical validation, our approach is promising to accelerate the discovery of force-targeted therapeutics.},
+  bibtex_show = {true},
+  selected    = {true}
+}
+
+@inproceedings{zhang2026sycophancy,
+  abbr        = {EMNLP Findings},
+  title       = {When Helpfulness Becomes Scientific Sycophancy: Triggering and Mitigating {LLM} Failures on Flawed Scientific Premises},
+  author      = {Zhang, Yiyuan and Hua, Cailong and Salapaka, Murti V. and Kang, Dongyeop},
+  booktitle   = {Findings of the Association for Computational Linguistics: EMNLP 2026},
+  year        = {2026},
+  publisher   = {Association for Computational Linguistics},
+  doi         = {10.18653/2026.findings-emnlp.1501},
+  html        = {https://aclanthology.org/2026.findings-emnlp.1501/},
+  pdf         = {https://aclanthology.org/2026.findings-emnlp.1501.pdf},
+  abstract    = {Large language models (LLMs) are increasingly used as scientific assistants, but their helpfulness can become harmful when they validate or build upon a user's flawed scientific premise instead of challenging it. We study this failure mode as scientific sycophancy and introduce SciSycEval, a trap-based benchmark that tests whether LLMs reject, ambiguously qualify, or sycophantically operationalize flawed but plausible premises. Using trap assertions constructed from evidence abstracts across six domains and three reasoning-error types, we evaluate high-performing models under controlled task and authority settings. We find that scientific sycophancy decreases sharply across stronger GPT models, but persists as a trigger-dependent failure mode: generative tasks, high-authority framing, domain-specific evidential gaps, and overgeneralized premises substantially amplify sycophantic behavior. Critical-evaluation prompts reduce but do not eliminate the failures, showing that scientific LLMs must be evaluated and safeguarded for epistemic robustness under the interaction pressures that trigger sycophancy, rather than for factual accuracy alone.},
+  bibtex_show = {true},
+  selected    = {true}
+}
+
+% TODO: add the full author list, and an arxiv = {xxxx.xxxxx} line once a preprint is posted.
+@unpublished{zhang2026mechpath,
+  abbr     = {Under review},
+  title    = {{MechPath}: Geometry-Preserving Flow Matching for Protein Mechanical Unfolding},
+  author   = {Zhang, Yiyuan and others},
+  note     = {Under review},
+  year     = {2026},
+  selected = {true}
+}
+
+@article{yue2026macroalgal,
+  abbr    = {EIA Review},
+  title   = {Multi-Dimensional Feasibility Assessment of Macroalgal Carbon for {China}'s Carbon Neutrality},
+  author  = {Yue, Lulu and Qu, Mengjie and Fan, Wei and Zou, Zhiyu and Zhang, Yiyuan and Chen, Ying},
+  journal = {Environmental Impact Assessment Review},
+  volume  = {121},
+  pages   = {108578},
+  year    = {2026},
+  doi     = {10.1016/j.eiar.2026.108578},
+  html    = {https://doi.org/10.1016/j.eiar.2026.108578}
+}
+
+@article{ren2026shape,
+  abbr    = {Eng. Struct.},
+  title   = {In-Situ {3D} Deformation Monitoring of Subsea Pipelines Using a Novel Rigid-Flex Shape Sensing Array},
+  author  = {Ren, Xueyu and Chen, Jiawang and Sun, S. and Zhou, Jie and Si, Yulin and Zhang, Yiyuan},
+  journal = {Engineering Structures},
+  volume  = {366},
+  pages   = {123262},
+  year    = {2026},
+  doi     = {10.1016/j.engstruct.2026.123262},
+  html    = {https://doi.org/10.1016/j.engstruct.2026.123262}
+}
+
+@article{ren2025sealevel,
+  abbr    = {IEEE TIM},
+  title   = {Toward Cost-Effective and Interpretable Sea-Level Prediction: {MEMS} Sensors and Temporal Fusion Transformer},
+  author  = {Ren, Xueyu and Chen, Jiawang and Zhou, Qixiao and Zhu, Hai and Sun, Shang and Ge, Yongqiang and Cao, Chen and Zhou, Peng and Si, Yulin and Zhang, Yiyuan},
+  journal = {IEEE Transactions on Instrumentation and Measurement},
+  volume  = {75},
+  pages   = {1--17},
+  year    = {2025},
+  doi     = {10.1109/TIM.2025.3632438},
+  html    = {https://doi.org/10.1109/TIM.2025.3632438}
+}
+
+@article{yue2025mapping,
+  abbr    = {RCR},
+  title   = {Mapping the Optimal Marine Zones for Artificial Upwelling and Assessing Its Macroalgae-Based Carbon Sink Potential in {China}},
+  author  = {Yue, Lulu and Zhang, Yiyuan and Zou, Zhiyu and Shi, Shanshan and Zhang, Yu and Zhao, Yonggang and Qu, Mengjie and Fan, Wei},
+  journal = {Resources, Conservation and Recycling},
+  volume  = {222},
+  pages   = {108468},
+  year    = {2025},
+  doi     = {10.1016/j.resconrec.2025.108468},
+  html    = {https://doi.org/10.1016/j.resconrec.2025.108468}
+}
+
+@article{zhao2025plume,
+  abbr    = {Ocean Eng.},
+  title   = {Plume Discharge Strategies for Artificial Downwelling in Stagnant Linear Stratified Environments},
+  author  = {Zhao, Yonggang and Zou, Zhiyu and Zhang, Yiyuan and Wen, Caining and Yue, Lulu and Hu, Shicheng and Fan, Wei},
+  journal = {Ocean Engineering},
+  volume  = {315},
+  pages   = {119678},
+  year    = {2025},
+  doi     = {10.1016/j.oceaneng.2024.119678},
+  html    = {https://doi.org/10.1016/j.oceaneng.2024.119678}
+}
+
+@article{ren2025clamp,
+  abbr    = {Ocean Eng.},
+  title   = {In-Situ Monitoring of Clamp-Repair-Induced Displacements in the Submarine Pipeline Using a {MEMS} Accelerometer Array: A Sea Trial},
+  author  = {Ren, Xueyu and Chen, Jiawang and Zhou, Peng and Jin, Zhangyong and Han, Ge and Si, Yulin and Zhang, Yiyuan and Peng, Xiaoqing and Chen, Xuehua and Peng, Yunchao},
+  journal = {Ocean Engineering},
+  volume  = {316},
+  pages   = {119905},
+  year    = {2025},
+  doi     = {10.1016/j.oceaneng.2024.119905},
+  html    = {https://doi.org/10.1016/j.oceaneng.2024.119905}
+}
+
+@article{zhang2024drl,
+  abbr        = {Ocean Eng.},
+  title       = {Deep Reinforcement Learning for Artificial Upwelling Energy Management},
+  author      = {Zhang, Yiyuan and Fan, Wei and Zou, Zhiyu and Zhang, Junjie and Zhao, Yonggang and Wang, Wenrui and Hu, Shicheng and Wen, Caining},
+  journal     = {Ocean Engineering},
+  volume      = {306},
+  pages       = {117980},
+  year        = {2024},
+  doi         = {10.1016/j.oceaneng.2024.117980},
+  html        = {https://doi.org/10.1016/j.oceaneng.2024.117980},
+  arxiv       = {2308.10199},
+  bibtex_show = {true},
+  selected    = {true}
+}
+
+@article{zhang2023layout,
+  abbr        = {Appl. Ocean Res.},
+  title       = {Layout Optimization for Underwater Nozzle Array of Air-Lifted Artificial Upwelling System Based on Discrete Particle Swarm Algorithm},
+  author      = {Zhang, Yiyuan and Fan, Wei and Zhao, Yonggang and Wen, Caining and Lin, Zhenni and Qu, Mengjie},
+  journal     = {Applied Ocean Research},
+  volume      = {140},
+  pages       = {103724},
+  year        = {2023},
+  doi         = {10.1016/j.apor.2023.103724},
+  html        = {https://doi.org/10.1016/j.apor.2023.103724},
+  bibtex_show = {true}
+}

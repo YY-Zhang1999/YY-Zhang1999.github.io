@@ -1,0 +1,26 @@
+"ICML":
+  url: https://icml.cc/
+  color: "#00369f"
+"EMNLP Findings":
+  url: https://2026.emnlp.org/
+  color: "#b5121b"
+"Under review":
+  color: "#6c757d"
+"Ocean Eng.":
+  url: https://www.sciencedirect.com/journal/ocean-engineering
+  color: "#00796b"
+"Appl. Ocean Res.":
+  url: https://www.sciencedirect.com/journal/applied-ocean-research
+  color: "#00796b"
+"IEEE TIM":
+  url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=19
+  color: "#00629b"
+"EIA Review":
+  url: https://www.sciencedirect.com/journal/environmental-impact-assessment-review
+  color: "#5d4037"
+"Eng. Struct.":
+  url: https://www.sciencedirect.com/journal/engineering-structures
+  color: "#5d4037"
+"RCR":
+  url: https://www.sciencedirect.com/journal/resources-conservation-and-recycling
+  color: "#5d4037"
