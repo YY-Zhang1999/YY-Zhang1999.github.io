@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Ph.D. student, <a href='https://twin-cities.umn.edu/'>University of Minnesota Twin Cities</a>. AI for Science.
+subtitle: Ph.D. candidate, <a href='https://twin-cities.umn.edu/'>University of Minnesota Twin Cities</a>. AI for Science.
 
 profile:
   align: right
@@ -24,7 +24,7 @@ latest_posts:
   enabled: false
 ---
 
-I am a third-year Ph.D. student at the University of Minnesota Twin Cities, advised by Prof. Murti Salapaka. I work on **AI for Science**: I build physics-guided generative models (diffusion, flow matching) for protein mechanics and single-molecule force spectroscopy, with applications to therapeutic discovery for Duchenne muscular dystrophy. I also study how reliable large language models are as scientific assistants.
+I am a third-year Ph.D. candidate at the University of Minnesota Twin Cities, advised by Prof. Murti Salapaka. I work on **AI for Science**: I build physics-guided generative models (diffusion, flow matching) for protein mechanics and single-molecule force spectroscopy, with applications to therapeutic discovery for Duchenne muscular dystrophy. I also study how reliable large language models are as scientific assistants.
 
 Recent work:
 

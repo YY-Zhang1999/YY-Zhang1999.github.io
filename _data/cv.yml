@@ -1,6 +1,6 @@
 cv:
   name: Yiyuan Zhang
-  label: Ph.D. Student
+  label: Ph.D. Candidate
   email: zhan9481@umn.edu
   location: Minneapolis, MN
   summary: "AI for Science: generative models (diffusion, flow matching) for protein structure and dynamics; physics-guided machine learning; protein mechanics and single-molecule biophysics; reliability of LLMs for scientific reasoning."
@@ -14,7 +14,7 @@ cv:
       - institution: University of Minnesota Twin Cities
         location: Minneapolis, MN, USA
         area: Mechanical Engineering
-        studyType: Ph.D. Student
+        studyType: Ph.D. Candidate
         start_date: 2024-09
         end_date: present
         highlights:
