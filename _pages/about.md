@@ -29,7 +29,7 @@ I am a third-year Ph.D. candidate at the University of Minnesota Twin Cities, ad
 Recent work:
 
 - **GenUnfold** (ICML 2026): a physics-guided diffusion model that generates protein mechanical unfolding trajectories directly from sequence and structure, predicting force–extension behavior that is otherwise slow and costly to measure or simulate.
-- **MechPath** (under review): geometry-preserving flow matching for protein mechanical unfolding.
+- **MechPath** (Accepted at ICLR 2027): geometry-preserving flow matching for protein mechanical unfolding.
 - **Scientific sycophancy in LLMs** (Findings of EMNLP 2026): SciSycEval, a benchmark that tests whether LLMs push back on flawed but plausible scientific premises, and what triggers and mitigates the failures.
 
 Before Minnesota, I received my M.S. from Zhejiang University, where I worked on deep reinforcement learning and optimization for ocean engineering systems, and my B.Eng. from Dalian Maritime University.

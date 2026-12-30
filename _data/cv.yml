@@ -45,7 +45,7 @@ cv:
         end_date: present
         highlights:
           - "GenUnfold (first author, ICML 2026): a physics-guided diffusion model that generates protein mechanical unfolding trajectories directly from sequence and structure."
-          - "MechPath (under review): a geometry-preserving flow-matching model for protein mechanical unfolding."
+          - "MechPath (first author, accepted at ICLR 2027): a geometry-preserving flow-matching model for protein mechanical unfolding."
           - "Scientific sycophancy in LLMs (first author, Findings of EMNLP 2026): how LLMs fail when given flawed scientific premises, what triggers the failures, and how to mitigate them."
 
       - company: Zhejiang University
