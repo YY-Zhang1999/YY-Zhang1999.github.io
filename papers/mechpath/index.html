@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MechPath: Geometry-Preserving Flow Matching for Protein Mechanical Unfolding</title>
+  <meta name="citation_title" content="MechPath: Geometry-Preserving Flow Matching for Protein Mechanical Unfolding">
+  <meta name="citation_author" content="Yiyuan Zhang">
+  <meta name="citation_author" content="Cailong Hua">
+  <meta name="citation_author" content="Murti Salapaka">
+  <meta name="citation_publication_date" content="2027">
+  <meta name="citation_conference_title" content="International Conference on Learning Representations (ICLR)">
+  <meta name="citation_pdf_url" content="https://yy-zhang1999.github.io/papers/mechpath/MechPath.pdf">
+  <link rel="canonical" href="https://yy-zhang1999.github.io/papers/mechpath/">
+  <style>
+    :root { color-scheme: light dark; }
+    body { max-width: 46rem; margin: 2rem auto; padding: 0 1rem; font-family: system-ui, sans-serif; line-height: 1.6; }
+    h1 { font-size: 1.8rem; line-height: 1.3; }
+  </style>
+</head>
+<body>
+  <p><a href="/publications/">&larr; Publications</a></p>
+  <h1>MechPath: Geometry-Preserving Flow Matching for Protein Mechanical Unfolding</h1>
+  <p>Yiyuan Zhang, Cailong Hua, Murti Salapaka</p>
+  <p>International Conference on Learning Representations (ICLR), 2027</p>
+  <p><a href="MechPath.pdf">PDF</a></p>
+  <h2>Abstract</h2>
+  <p>Understanding how proteins unfold under force is important for elucidating their mechanical functions and associated mechanopathologies, such as cardiomyopathy and muscular dystrophy. Steered molecular dynamics (SMD) simulations resolve unfolding structural dynamics under physiologically relevant pulling geometries, but their high computational cost limits extensive pathway sampling. Existing generative models for protein dynamics offer a scalable alternative, yet typically construct probability paths in ambient structural spaces that do not preserve the constraints imposed by mechanical pulling. Here, we formulate unfolding trajectory generation as probability transport directly on the path geometry induced by mechanical unfolding. We parameterize each unfolding pathway by separating monotonic unfolding progress along the pulling reaction coordinate from the remaining conformational degrees of freedom. Building on this formulation, we introduce MechPath, a flow-matching framework that learns the transport in unconstrained latent tokens and maps it back to structural trajectories through a geometry-preserving realization map. This construction makes the satisfaction of the mechanical constraints an invariant of the entire generative probability path. In the absence of a public benchmark, we further establish a large-scale dataset comprising 6,750 SMD trajectories from 1,350 proteins. On this benchmark, MechPath consistently outperforms general-purpose protein dynamics generators in structural accuracy, conformational-distribution recovery, whole-pathway similarity, and underlying contact-release dynamics. The results show that incorporating the geometry of externally driven molecular processes into generative probability paths substantially improves structural pathway generation, which provides a scalable route to study molecular mechanisms underlying mechanopathologies.</p>
+</body>
+</html>
